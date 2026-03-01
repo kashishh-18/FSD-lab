@@ -1,0 +1,152 @@
+body
+{
+font-family: Arial;
+margin:0;
+background:#f4f6f9;
+}
+
+
+/* Header */
+
+header
+{
+background:linear-gradient(to right,#4facfe,#00f2fe);
+
+color:white;
+
+text-align:center;
+
+padding:40px;
+}
+
+
+/* Navigation */
+
+nav
+{
+background:white;
+
+text-align:center;
+
+padding:15px;
+
+box-shadow:0px 2px 5px gray;
+}
+
+
+nav a
+{
+margin:20px;
+
+text-decoration:none;
+
+color:black;
+
+font-weight:bold;
+
+font-size:18px;
+}
+
+
+nav a:hover
+{
+color:blue;
+}
+
+
+/* Main Container */
+
+.container
+{
+width:80%;
+
+margin:auto;
+}
+
+
+/* Sections */
+
+section
+{
+background:white;
+
+margin-top:25px;
+
+padding:25px;
+
+border-radius:12px;
+
+box-shadow:0px 0px 10px lightgray;
+}
+
+
+/* Skills Cards */
+
+.skills
+{
+text-align:center;
+}
+
+
+.card
+{
+display:inline-block;
+
+background:#4facfe;
+
+color:white;
+
+padding:15px 25px;
+
+margin:10px;
+
+border-radius:25px;
+
+font-size:18px;
+
+box-shadow:0px 4px 8px gray;
+}
+
+
+/* Project Cards */
+
+.projects
+{
+display:flex;
+
+justify-content:space-around;
+
+flex-wrap:wrap;
+}
+
+
+.project-card
+{
+width:40%;
+
+background:#f9f9f9;
+
+padding:20px;
+
+margin:10px;
+
+border-radius:10px;
+
+box-shadow:0px 4px 8px lightgray;
+}
+
+
+/* Footer */
+
+footer
+{
+margin-top:30px;
+
+background:#222;
+
+color:white;
+
+text-align:center;
+
+padding:15px;
+}
